@@ -1,0 +1,5 @@
+.gitignore
+.git/**
+images/icon.svg
+images/icon-512.png
+*.vsix

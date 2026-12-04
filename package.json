@@ -1,0 +1,65 @@
+{
+  "name": "branch-diff-stats",
+  "displayName": "Branch Diff Stats",
+  "description": "Shows the lines added and deleted on your branch (+12 −3) in the status bar, compared with the PR base or the default branch.",
+  "version": "0.4.0",
+  "publisher": "abhay-bisht",
+  "author": {
+    "name": "Abhay Bisht",
+    "url": "https://www.abhaybisht.com"
+  },
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#1E232D",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Abhay2133/branch-diff-stats"
+  },
+  "homepage": "https://github.com/Abhay2133/branch-diff-stats#readme",
+  "bugs": {
+    "url": "https://github.com/Abhay2133/branch-diff-stats/issues"
+  },
+  "categories": [
+    "SCM Providers",
+    "Other"
+  ],
+  "keywords": [
+    "git",
+    "diff",
+    "status bar",
+    "lines changed",
+    "pull request",
+    "branch"
+  ],
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "extensionKind": [
+    "workspace"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "branchDiffStats.refresh",
+        "title": "Branch Diff Stats: Refresh"
+      }
+    ],
+    "configuration": {
+      "title": "Branch Diff Stats",
+      "properties": {
+        "branchDiffStats.icon": {
+          "type": "string",
+          "default": "git-compare",
+          "description": "Codicon name shown before the counts, e.g. git-compare, diff, git-pull-request, source-control, git-commit."
+        }
+      }
+    }
+  }
+}
