@@ -2,7 +2,7 @@
   "name": "branch-diff-stats",
   "displayName": "Branch Diff Stats",
   "description": "Shows the lines added and deleted on your branch (+12 −3) in the status bar, compared with the PR base or the default branch.",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "publisher": "abhay-bisht",
   "author": {
     "name": "Abhay Bisht",
@@ -11,8 +11,8 @@
   "license": "MIT",
   "icon": "images/icon.png",
   "galleryBanner": {
-    "color": "#1E232D",
-    "theme": "dark"
+    "color": "#F6F8FA",
+    "theme": "light"
   },
   "repository": {
     "type": "git",
