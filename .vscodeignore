@@ -3,3 +3,4 @@
 images/icon.svg
 images/icon-512.png
 *.vsix
+images/screenshots/**

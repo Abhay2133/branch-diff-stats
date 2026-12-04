@@ -2,9 +2,12 @@
 
 See how big your branch is at a glance. Branch Diff Stats puts the lines you've added and deleted in the VS Code status bar:
 
-```
-⇆ +128 −34
-```
+![Branch Diff Stats in the VS Code status bar](images/screenshots/window-dark.png)
+
+It fits in with any theme:
+
+![Status bar item in a light theme](images/screenshots/statusbar-light.png)
+![Status bar item in a dark theme](images/screenshots/statusbar-dark.png)
 
 ## What it counts
 
@@ -13,6 +16,8 @@ See how big your branch is at a glance. Branch Diff Stats puts the lines you've 
 - New files that git isn't tracking yet are not counted until you `git add` them.
 
 Hover the item to see the branch, the base and the PR number. Click it to open Source Control.
+
+![Tooltip with the branch and its base](images/screenshots/tooltip-light.png)
 
 ## When it updates
 
